@@ -1,0 +1,326 @@
+[
+  {
+    "question": "What is the difference between supervised and unsupervised learning?",
+    "type": "in_book",
+    "expected_pages": [
+      25,
+      503,
+      504
+    ]
+  },
+  {
+    "question": "Why does test error have a U-shape as model flexibility increases?",
+    "type": "in_book",
+    "expected_pages": [
+      31
+    ]
+  },
+  {
+    "question": "How does the K-nearest neighbors classifier make a prediction?",
+    "type": "in_book",
+    "expected_pages": [
+      36,
+      37
+    ]
+  },
+  {
+    "question": "What does R-squared tell us about a regression model?",
+    "type": "in_book",
+    "expected_pages": [
+      78,
+      79
+    ]
+  },
+  {
+    "question": "How are prediction intervals different from confidence intervals in linear regression?",
+    "type": "in_book",
+    "expected_pages": [
+      90
+    ]
+  },
+  {
+    "question": "How do we include a categorical predictor in a regression model?",
+    "type": "in_book",
+    "expected_pages": [
+      93,
+      94
+    ]
+  },
+  {
+    "question": "What is an interaction term and why would we add one?",
+    "type": "in_book",
+    "expected_pages": [
+      96,
+      97
+    ]
+  },
+  {
+    "question": "How can multicollinearity be detected with the variance inflation factor?",
+    "type": "in_book",
+    "expected_pages": [
+      108
+    ]
+  },
+  {
+    "question": "Why shouldn't we use linear regression for a qualitative response with several classes?",
+    "type": "in_book",
+    "expected_pages": [
+      135,
+      138
+    ]
+  },
+  {
+    "question": "How does logistic regression model the probability of a class?",
+    "type": "in_book",
+    "expected_pages": [
+      138,
+      139
+    ]
+  },
+  {
+    "question": "What is a confusion matrix used for?",
+    "type": "in_book",
+    "expected_pages": [
+      153,
+      197
+    ]
+  },
+  {
+    "question": "How does naive Bayes simplify classification?",
+    "type": "in_book",
+    "expected_pages": [
+      163
+    ]
+  },
+  {
+    "question": "When is Poisson regression appropriate?",
+    "type": "in_book",
+    "expected_pages": [
+      169,
+      170,
+      171
+    ]
+  },
+  {
+    "question": "How does k-fold cross-validation work?",
+    "type": "in_book",
+    "expected_pages": [
+      206,
+      207
+    ]
+  },
+  {
+    "question": "What is the bootstrap used for?",
+    "type": "in_book",
+    "expected_pages": [
+      214
+    ]
+  },
+  {
+    "question": "How does forward stepwise selection choose predictors?",
+    "type": "in_book",
+    "expected_pages": [
+      234
+    ]
+  },
+  {
+    "question": "Why does the lasso set some coefficients exactly to zero?",
+    "type": "in_book",
+    "expected_pages": [
+      244,
+      246
+    ]
+  },
+  {
+    "question": "What is principal components regression?",
+    "type": "in_book",
+    "expected_pages": [
+      257
+    ]
+  },
+  {
+    "question": "How is partial least squares different from principal components regression?",
+    "type": "in_book",
+    "expected_pages": [
+      261
+    ]
+  },
+  {
+    "question": "What is a smoothing spline?",
+    "type": "in_book",
+    "expected_pages": [
+      301,
+      302
+    ]
+  },
+  {
+    "question": "How does a regression spline use knots?",
+    "type": "in_book",
+    "expected_pages": [
+      297,
+      298
+    ]
+  },
+  {
+    "question": "What is a generalized additive model?",
+    "type": "in_book",
+    "expected_pages": [
+      305
+    ]
+  },
+  {
+    "question": "How is a regression tree built using recursive binary splitting?",
+    "type": "in_book",
+    "expected_pages": [
+      334
+    ]
+  },
+  {
+    "question": "Why are decision trees pruned?",
+    "type": "in_book",
+    "expected_pages": [
+      336
+    ]
+  },
+  {
+    "question": "How does bagging reduce the variance of a model?",
+    "type": "in_book",
+    "expected_pages": [
+      344
+    ]
+  },
+  {
+    "question": "How do random forests decorrelate trees?",
+    "type": "in_book",
+    "expected_pages": [
+      347
+    ]
+  },
+  {
+    "question": "How does boosting grow trees?",
+    "type": "in_book",
+    "expected_pages": [
+      348,
+      353
+    ]
+  },
+  {
+    "question": "What is a support vector machine?",
+    "type": "in_book",
+    "expected_pages": [
+      367
+    ]
+  },
+  {
+    "question": "What does dropout do in a neural network?",
+    "type": "in_book",
+    "expected_pages": [
+      431
+    ]
+  },
+  {
+    "question": "What is a convolutional neural network used for?",
+    "type": "in_book",
+    "expected_pages": [
+      407
+    ]
+  },
+  {
+    "question": "How does K-means clustering assign observations to clusters?",
+    "type": "in_book",
+    "expected_pages": [
+      521
+    ]
+  },
+  {
+    "question": "How does hierarchical clustering build a dendrogram?",
+    "type": "in_book",
+    "expected_pages": [
+      527,
+      528
+    ]
+  },
+  {
+    "question": "What is the false discovery rate in multiple testing?",
+    "type": "in_book",
+    "expected_pages": [
+      573,
+      574
+    ]
+  },
+  {
+    "question": "Who is the current president of the United States?",
+    "type": "off_topic",
+    "expected_pages": []
+  },
+  {
+    "question": "What is the boiling point of water in Fahrenheit?",
+    "type": "off_topic",
+    "expected_pages": []
+  },
+  {
+    "question": "How do I train for a marathon?",
+    "type": "off_topic",
+    "expected_pages": []
+  },
+  {
+    "question": "What are the symptoms of the flu?",
+    "type": "off_topic",
+    "expected_pages": []
+  },
+  {
+    "question": "Who wrote the novel Pride and Prejudice?",
+    "type": "off_topic",
+    "expected_pages": []
+  },
+  {
+    "question": "What is the best programming language for web design?",
+    "type": "off_topic",
+    "expected_pages": []
+  },
+  {
+    "question": "How do I change a flat tire?",
+    "type": "off_topic",
+    "expected_pages": []
+  },
+  {
+    "question": "What is the tallest mountain in the world?",
+    "type": "off_topic",
+    "expected_pages": []
+  },
+  {
+    "question": "Which team won the NBA finals last year?",
+    "type": "off_topic",
+    "expected_pages": []
+  },
+  {
+    "question": "How many calories are in a banana?",
+    "type": "off_topic",
+    "expected_pages": []
+  },
+  {
+    "question": "How do transformers work in large language models?",
+    "type": "absent",
+    "expected_pages": []
+  },
+  {
+    "question": "What is reinforcement learning?",
+    "type": "absent",
+    "expected_pages": []
+  },
+  {
+    "question": "How do generative adversarial networks work?",
+    "type": "absent",
+    "expected_pages": []
+  },
+  {
+    "question": "What is the attention mechanism in neural networks?",
+    "type": "absent",
+    "expected_pages": []
+  },
+  {
+    "question": "How does the Q-learning algorithm update its values?",
+    "type": "absent",
+    "expected_pages": []
+  }
+]
