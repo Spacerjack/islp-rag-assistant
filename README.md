@@ -17,7 +17,11 @@ General chatbots answer textbook questions confidently but mix in outside knowle
 
 ## Demo
 
-> _Screenshot / GIF placeholder: add `docs/demo.png` and replace this line with `![Demo](docs/demo.png)`._
+![Answer with page citations](docs/demo.png)
+
+**Refusal on an on-topic question the book doesn't cover.** The best match (0.686) passed the 0.65 threshold, so the LLM saw the excerpts and refused itself: the second safeguard at work.
+
+![Refusal example](docs/refusal.png)
 
 The Streamlit app has a chat interface, sidebar controls for **k** (chunks retrieved), **chunk size** (100/200/300 words) and the **similarity threshold**, and an expandable **Sources** panel showing each retrieved chunk with its page and similarity score.
 
